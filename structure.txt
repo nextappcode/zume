@@ -1,0 +1,15 @@
+zume-rust/
+├── Cargo.toml
+├── tauri.conf.json
+├── src-tauri/
+│   ├── Cargo.toml
+│   ├── build.rs
+│   └── src/
+│       ├── main.rs
+│       ├── zume.rs
+│       └── commands.rs
+├── src/
+│   ├── main.rs
+│   ├── styles.css
+│   └── zume.ts
+└── index.html
